@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "clickswap",
+  "version": "${version}",
+  "name": "Click Swap",
+  "description": "Press a key to swap left and right click. Works as a toggle or only while the key is held. Configurable in Mod Menu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.clickswap.ClickSwapClient"],
+    "modmenu": ["com.clickswap.ModMenuIntegration"]
+  },
+  "mixins": ["clickswap.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
